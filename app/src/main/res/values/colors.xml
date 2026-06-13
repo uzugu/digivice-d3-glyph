@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="d3v2_green">#7ED957</color>
+    <color name="d3v2_dark">#101315</color>
+    <color name="d3v2_panel">#13201A</color>
+    <color name="d3v2_border">#547A52</color>
+    <color name="d3v2_text">#F4F6F8</color>
+    <color name="d3v2_subtitle">#B7C0C8</color>
+</resources>
